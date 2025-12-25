@@ -1,0 +1,165 @@
+=== NET TOPOLOGY ===
+
+1: PRIMARY_INPUT (1gat) -> GATE_6
+2: PRIMARY_INPUT (2gat) -> GATE_7
+3: PRIMARY_INPUT (3gat) -> GATE_8
+4: PRIMARY_INPUT (4gat) -> GATE_9
+5: PRIMARY_INPUT (5gat) -> GATE_10
+6: GATE_6 (inv) -> GATE_11
+7: GATE_7 (inv) -> GATE_11
+8: GATE_8 (inv) -> GATE_12, GATE_13 (via fanouts)
+  8_1: -> GATE_12
+  8_2: -> GATE_13
+9: GATE_9 (inv) -> GATE_16
+10: GATE_10 (inv) -> GATE_14
+11: GATE_11 (or) -> GATE_12, GATE_13 (via fanouts)
+  11_1: -> GATE_12
+  11_2: -> GATE_13
+12: GATE_12 (or) -> GATE_14
+13: GATE_13 (and) -> GATE_15
+14: GATE_14 (and) -> GATE_15
+15: GATE_15 (or) -> GATE_16
+16: GATE_16 (and) -> GATE_17
+17: GATE_17 (inv) -> OUTPUT/unused
+==================================================
+
+=== Timepoint 0 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 1
+Gate 8 (inv): 1
+Gate 9 (inv): 1
+Gate 10 (inv): 1
+Gate 11 (or): 1
+Gate 12 (or): 1
+Gate 13 (and): 1
+Gate 14 (and): 1
+Gate 15 (or): 1
+Gate 16 (and): 1
+Gate 17 (inv): 0
+
+Nets:
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 1
+  7: 1
+  8_1: 1
+  8_2: 1
+  9: 1
+  10: 1
+  11_1: 1
+  11_2: 1
+  12: 1
+  13: 1
+  14: 1
+  15: 1
+  16: 1
+  17: 0
+
+=== Timepoint 1 ===
+Gate 6 (inv): 0
+Gate 7 (inv): 1
+Gate 8 (inv): 1
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 1
+Gate 12 (or): 1
+Gate 13 (and): 1
+Gate 14 (and): 0
+Gate 15 (or): 1
+Gate 16 (and): 0
+Gate 17 (inv): 1
+
+Nets:
+  1: 1
+  2: 0
+  3: 0
+  4: 1
+  5: 1
+  6: 0
+  7: 1
+  8_1: 1
+  8_2: 1
+  9: 0
+  10: 0
+  11_1: 1
+  11_2: 1
+  12: 1
+  13: 1
+  14: 0
+  15: 1
+  16: 0
+  17: 1
+
+=== Timepoint 2 ===
+Gate 6 (inv): 0
+Gate 7 (inv): 0
+Gate 8 (inv): 0
+Gate 9 (inv): 1
+Gate 10 (inv): 1
+Gate 11 (or): 0
+Gate 12 (or): 0
+Gate 13 (and): 0
+Gate 14 (and): 0
+Gate 15 (or): 0
+Gate 16 (and): 0
+Gate 17 (inv): 1
+
+Nets:
+  1: 1
+  2: 1
+  3: 1
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8_1: 0
+  8_2: 0
+  9: 1
+  10: 1
+  11_1: 0
+  11_2: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 1
+
+=== Timepoint 3 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 1
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 1
+Gate 12 (or): 1
+Gate 13 (and): 1
+Gate 14 (and): 0
+Gate 15 (or): 1
+Gate 16 (and): 0
+Gate 17 (inv): 1
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 1
+  8_2: 1
+  9: 0
+  10: 0
+  11_1: 1
+  11_2: 1
+  12: 1
+  13: 1
+  14: 0
+  15: 1
+  16: 0
+  17: 1
+

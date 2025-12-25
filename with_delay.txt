@@ -1,0 +1,395 @@
+=== GATE DELAY SIMULATION ===
+
+=== PRIMARY INPUT TIME TRACES ===
+Input 1: t=0:U, t=1:0, t=2:1, t=4:0
+Input 2: t=0:U, t=1:0, t=3:1
+Input 3: t=0:U, t=2:0, t=4:1, t=5:0
+Input 4: t=0:U, t=1:0, t=2:1, t=3:0, t=4:1
+Input 5: t=0:U, t=1:0, t=2:1, t=3:0, t=4:1
+
+=== GATE TIME TRACES ===
+Gate 6 (inv): t=0:U, t=2:1, t=3:0, t=5:1
+Gate 7 (inv): t=0:U, t=2:1, t=4:0
+Gate 8 (inv): t=0:U, t=4:1, t=6:0
+Gate 9 (inv): t=0:U, t=2:1, t=3:0
+Gate 10 (inv): t=0:U, t=2:1, t=3:0
+Gate 11 (or): t=0:U, t=4:1, t=6:0
+Gate 12 (or): t=0:U, t=5:1, t=7:0
+Gate 13 (and): t=0:U, t=5:1, t=7:0
+Gate 14 (and): t=0:U, t=6:0
+Gate 15 (or): t=0:U, t=7:1, t=8:0
+Gate 16 (and): t=0:U, t=8:0
+Gate 17 (inv): t=0:U, t=8:1
+
+=== VALUE TIMELINE (time columns) ===
+Gate/Time |   0 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9
+--------------------------------------------------------------------
+   1 (in).  |  U  |  0  |  1  |  1  |  0  |  0  |  0  |  0  |  0  |  0 
+   2 (in).  |  U  |  0  |  0  |  1  |  1  |  1  |  1  |  1  |  1  |  1 
+   3 (in).  |  U  |  U  |  0  |  0  |  1  |  0  |  0  |  0  |  0  |  0 
+   4 (in).  |  U  |  0  |  1  |  0  |  1  |  1  |  1  |  1  |  1  |  1 
+   5 (in).  |  U  |  0  |  1  |  0  |  1  |  1  |  1  |  1  |  1  |  1 
+   6 (inv). |  U  |  U  |  1  |  0  |  0  |  1  |  1  |  1  |  1  |  1 
+   7 (inv). |  U  |  U  |  1  |  1  |  0  |  0  |  0  |  0  |  0  |  0 
+   8 (inv). |  U  |  U  |  U  |  U  |  1  |  1  |  0  |  0  |  0  |  0 
+   9 (inv). |  U  |  U  |  1  |  0  |  0  |  0  |  0  |  0  |  0  |  0 
+  10 (inv). |  U  |  U  |  1  |  0  |  0  |  0  |  0  |  0  |  0  |  0 
+  11 (or). |  U  |  U  |  U  |  U  |  1  |  1  |  0  |  0  |  0  |  0 
+  12 (or). |  U  |  U  |  U  |  U  |  U  |  1  |  1  |  0  |  0  |  0 
+  13 (and). |  U  |  U  |  U  |  U  |  U  |  1  |  1  |  0  |  0  |  0 
+  14 (and). |  U  |  U  |  U  |  U  |  U  |  U  |  0  |  0  |  0  |  0 
+  15 (or). |  U  |  U  |  U  |  U  |  U  |  U  |  U  |  1  |  0  |  0 
+  16 (and). |  U  |  U  |  U  |  U  |  U  |  U  |  U  |  U  |  0  |  0 
+  17 (inv). |  U  |  U  |  U  |  U  |  U  |  U  |  U  |  U  |  1  |  1 
+
+=== TIME SNAPSHOTS ===
+=== Time 0 ===
+Gate 6 (inv): U
+Gate 7 (inv): U
+Gate 8 (inv): U
+Gate 9 (inv): U
+Gate 10 (inv): U
+Gate 11 (or): U
+Gate 12 (or): U
+Gate 13 (and): U
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: U
+  2: U
+  3: U
+  4: U
+  5: U
+  6: U
+  7: U
+  8_1: U
+  8_2: U
+  9: U
+  10: U
+  11_1: U
+  11_2: U
+  12: U
+  13: U
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 1 ===
+Gate 6 (inv): U
+Gate 7 (inv): U
+Gate 8 (inv): U
+Gate 9 (inv): U
+Gate 10 (inv): U
+Gate 11 (or): U
+Gate 12 (or): U
+Gate 13 (and): U
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 0
+  2: 0
+  3: U
+  4: 0
+  5: 0
+  6: U
+  7: U
+  8_1: U
+  8_2: U
+  9: U
+  10: U
+  11_1: U
+  11_2: U
+  12: U
+  13: U
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 2 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 1
+Gate 8 (inv): U
+Gate 9 (inv): 1
+Gate 10 (inv): 1
+Gate 11 (or): U
+Gate 12 (or): U
+Gate 13 (and): U
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 1
+  2: 0
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 1
+  8_1: U
+  8_2: U
+  9: 1
+  10: 1
+  11_1: U
+  11_2: U
+  12: U
+  13: U
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 3 ===
+Gate 6 (inv): 0
+Gate 7 (inv): 1
+Gate 8 (inv): U
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): U
+Gate 12 (or): U
+Gate 13 (and): U
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 1
+  2: 1
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 1
+  8_1: U
+  8_2: U
+  9: 0
+  10: 0
+  11_1: U
+  11_2: U
+  12: U
+  13: U
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 4 ===
+Gate 6 (inv): 0
+Gate 7 (inv): 0
+Gate 8 (inv): 1
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 1
+Gate 12 (or): U
+Gate 13 (and): U
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 0
+  2: 1
+  3: 1
+  4: 1
+  5: 1
+  6: 0
+  7: 0
+  8_1: 1
+  8_2: 1
+  9: 0
+  10: 0
+  11_1: 1
+  11_2: 1
+  12: U
+  13: U
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 5 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 1
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 1
+Gate 12 (or): 1
+Gate 13 (and): 1
+Gate 14 (and): U
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 1
+  8_2: 1
+  9: 0
+  10: 0
+  11_1: 1
+  11_2: 1
+  12: 1
+  13: 1
+  14: U
+  15: U
+  16: U
+  17: U
+
+=== Time 6 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 0
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 0
+Gate 12 (or): 1
+Gate 13 (and): 1
+Gate 14 (and): 0
+Gate 15 (or): U
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 0
+  8_2: 0
+  9: 0
+  10: 0
+  11_1: 0
+  11_2: 0
+  12: 1
+  13: 1
+  14: 0
+  15: U
+  16: U
+  17: U
+
+=== Time 7 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 0
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 0
+Gate 12 (or): 0
+Gate 13 (and): 0
+Gate 14 (and): 0
+Gate 15 (or): 1
+Gate 16 (and): U
+Gate 17 (inv): U
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 0
+  8_2: 0
+  9: 0
+  10: 0
+  11_1: 0
+  11_2: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 1
+  16: U
+  17: U
+
+=== Time 8 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 0
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 0
+Gate 12 (or): 0
+Gate 13 (and): 0
+Gate 14 (and): 0
+Gate 15 (or): 0
+Gate 16 (and): 0
+Gate 17 (inv): 1
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 0
+  8_2: 0
+  9: 0
+  10: 0
+  11_1: 0
+  11_2: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 1
+
+=== Time 9 ===
+Gate 6 (inv): 1
+Gate 7 (inv): 0
+Gate 8 (inv): 0
+Gate 9 (inv): 0
+Gate 10 (inv): 0
+Gate 11 (or): 0
+Gate 12 (or): 0
+Gate 13 (and): 0
+Gate 14 (and): 0
+Gate 15 (or): 0
+Gate 16 (and): 0
+Gate 17 (inv): 1
+
+Nets:
+  1: 0
+  2: 1
+  3: 0
+  4: 1
+  5: 1
+  6: 1
+  7: 0
+  8_1: 0
+  8_2: 0
+  9: 0
+  10: 0
+  11_1: 0
+  11_2: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 1
+
